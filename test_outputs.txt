@@ -1,0 +1,22 @@
+==================================================
+Welcome to the Personal Information Manager !
+==================================================
+
+Enter your favorite food : Chole Bhature
+Enter your favorite colour : Blue
+
+----------------------------------------
+	 My Personal Profile 
+----------------------------------------
+Name               :ABHINAV MEHROTRA
+Age                :22 years
+Age in Months      :264 
+City               :Kanpur
+Hobby              :Fitness
+Favorite Food      :Chole Bhature
+Favorite Colour    :Blue
+
+ Thank you for using Personal Information Manager. 
+ Goodbye!!!!  Have a nice day !
+
+=== Code Execution Successful ===
